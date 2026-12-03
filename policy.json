@@ -1,6 +1,6 @@
 {
   "schema": "lipi-policy-v1",
-  "emergencyStop": true,
+  "emergencyStop": false,
   "minVersion": "1.0.0",
   "blockedVersions": [],
   "title": "Scheduled maintenance",
@@ -23,5 +23,5 @@
     "maxOutputTokens": 0
   },
   "announcement": null,
-  "updatedAt": "2026-12-03T11:24:16.784Z"
+  "updatedAt": "2026-12-03T11:26:32.846Z"
 }
